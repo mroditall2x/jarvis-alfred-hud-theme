@@ -1,0 +1,5 @@
+{
+  "name": "jarvis-hud-theme",
+  "owner": { "name": "mroditall2x" },
+  "plugins": [{ "name": "jarvis-hud-theme", "source": "./" }]
+}
